@@ -605,6 +605,11 @@ escalade@^3.2.0:
   resolved "https://registry.yarnpkg.com/escalade/-/escalade-3.2.0.tgz#011a3f69856ba189dffa7dc8fcce99d2a87903e5"
   integrity sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==
 
+evx@^1.1.1:
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/evx/-/evx-1.1.1.tgz#c43216d0c3849f77e3737c80982937d99d2a7785"
+  integrity sha512-EnQY5Auqs7Vw/chNmCq+myBUVneB0EhS4tW3Pce3V0hilPx7YiSQhJUBrjllvscVQfi3oPy7we26zDZSIlmDBA==
+
 fast-glob@^3.3.2:
   version "3.3.2"
   resolved "https://registry.yarnpkg.com/fast-glob/-/fast-glob-3.3.2.tgz#a904501e57cfdd2ffcded45e99a54fef55e46129"
@@ -860,6 +865,13 @@ path-scurry@^1.11.1:
   dependencies:
     lru-cache "^10.2.0"
     minipass "^5.0.0 || ^6.0.2 || ^7.0.0"
+
+picoapp@^3.6.2:
+  version "3.6.2"
+  resolved "https://registry.yarnpkg.com/picoapp/-/picoapp-3.6.2.tgz#55d6f18c0daab81a3782dcfe4f4fa4811748c2f9"
+  integrity sha512-T9s2IQIzK/gqyDkmRhDs4XH0VmT/2fIJNcTPgN2onoBr7b01ArbPRVjHyORmFCJj6waxHciMkBQF3ybCeznCFA==
+  dependencies:
+    evx "^1.1.1"
 
 picocolors@^1.0.0, picocolors@^1.0.1, picocolors@^1.1.0, picocolors@^1.1.1:
   version "1.1.1"

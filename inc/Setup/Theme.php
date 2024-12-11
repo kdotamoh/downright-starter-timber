@@ -27,7 +27,7 @@ class Theme
     wp_enqueue_style('theme-style', $filename, [], null, 'screen');
 
     // register theme-script-js
-    $filename = Vite::asset('resources/scripts/app.js');
+    $filename = Vite::asset('resources/scripts/main.js');
 
     // enqueue theme-script-js into our head (change false to true for footer)
     wp_enqueue_script('theme-script', $filename, [], null, false);

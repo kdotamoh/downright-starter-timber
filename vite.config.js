@@ -17,10 +17,9 @@ export default defineConfig({
     sourcemap: true,
     rollupOptions: {
       input: [
-        "resources/scripts/app.js",
+        "resources/scripts/main.js",
         "resources/styles/styles.css",
         // "resources/styles/critical.css",
-        // "resources/img/laurus-logo_white.png",
       ],
       output: {
         entryFileNames: `[hash].js`,
@@ -35,7 +34,7 @@ export default defineConfig({
   plugins: [
     laravel({
       publicDirectory: "dist",
-      input: ["resources/scripts/app.js", "resources/styles/styles.css"],
+      input: ["resources/scripts/main.js", "resources/styles/styles.css"],
       // refresh: ["**.php", "**.twig"],
     }),
     {

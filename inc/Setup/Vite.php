@@ -43,7 +43,7 @@ class Vite
    * @return string|null
    * @throws Exception
    */
-  public static function init(string $buildPath = null, bool $output = true): string|null
+  public static function init(?string $buildPath = null, bool $output = true): string|null
   {
 
     static::$isHot = file_exists(static::hotFilePath());
@@ -89,7 +89,7 @@ class Vite
    * @return void
    * @throws Exception
    */
-  public static function enqueue_module(string $buildPath = null): void
+  public static function enqueue_module(?string $buildPath = null): void
   {
     // we only want to continue if we have a client.
     if (!$client = Vite::init($buildPath, false)) {

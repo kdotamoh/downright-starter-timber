@@ -3,10 +3,10 @@
  * Twig
  *
  * @package    WordPress
- * @subpackage EveryMonday/Setup/Theme
+ * @subpackage DownrightStarter/Setup/Theme
  */
 
-namespace EveryMonday\Setup;
+namespace DownrightStarter\Setup;
 
 use Twig\Extra\Html\{HtmlExtension};
 use Twig\{TwigFunction};

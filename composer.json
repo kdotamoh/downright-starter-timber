@@ -1,5 +1,5 @@
 {
-  "name": "downright/everymonday",
+  "name": "downright/starter-theme",
   "description": "Starter theme to build a Timber theme",
   "type": "wordpress-theme",
   "license": "MIT",
@@ -11,7 +11,7 @@
   ],
   "autoload": {
     "psr-4": {
-      "EveryMonday\\": "./inc"
+      "DownrightStarter\\": "./inc"
     },
     "files": [
       "./inc/Setup/Vite.php",

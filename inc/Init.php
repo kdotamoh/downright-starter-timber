@@ -3,10 +3,10 @@
  * Bootstraps WordPress theme related functions
  * 
  * @package Wordpress
- * @subpackage EveryMonday
+ * @subpackage DownrightStarter
  */
 
-namespace EveryMonday;
+namespace DownrightStarter;
 
 /**
  * Init

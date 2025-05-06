@@ -13,7 +13,7 @@ use Timber\Timber;
 
 
 Timber::init();
-EveryMonday\Init::run_services();
+DownrightStarter\Init::run_services();
 
 
 // Sets the directories (inside your theme) to find .twig files.

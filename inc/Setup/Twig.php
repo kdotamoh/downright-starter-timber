@@ -3,10 +3,10 @@
  * Twig
  *
  * @package    WordPress
- * @subpackage DownrightStarter/Setup/Theme
+ * @subpackage EmmaOfosua/Setup/Theme
  */
 
-namespace DownrightStarter\Setup;
+namespace EmmaOfosua\Setup;
 
 use Twig\Extra\Html\{HtmlExtension};
 use Twig\{TwigFunction};

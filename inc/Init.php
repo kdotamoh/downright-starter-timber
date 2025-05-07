@@ -3,10 +3,10 @@
  * Bootstraps WordPress theme related functions
  * 
  * @package Wordpress
- * @subpackage DownrightStarter
+ * @subpackage EmmaOfosua
  */
 
-namespace DownrightStarter;
+namespace EmmaOfosua;
 
 /**
  * Init

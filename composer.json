@@ -11,7 +11,7 @@
   ],
   "autoload": {
     "psr-4": {
-      "DownrightStarter\\": "./inc"
+      "EmmaOfosua\\": "./inc"
     },
     "files": [
       "./inc/Setup/Vite.php",

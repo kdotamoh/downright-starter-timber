@@ -1,0 +1,7 @@
+.link {
+  @apply px-3 py-2 lg:px-6 lg:py-3 rounded-lg bg-[#0B634C] text-white lg:text-xl 
+}
+
+.heading {
+  @apply mb-6 text-center font-benton-sans uppercase text-3xl lg:text-[2.5rem]
+}

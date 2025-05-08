@@ -26,7 +26,8 @@
     }
   ],
   "require": {
-    "timber/timber": "2.x-dev"
+    "timber/timber": "2.x-dev",
+    "twig/html-extra": "^3.21"
   },
   "require-dev": {
     "automattic/wordbless": "^0.4.2",

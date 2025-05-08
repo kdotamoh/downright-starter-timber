@@ -27,7 +27,7 @@ class Twig
   public function run(): void
   {
     add_filter('timber/twig', array($this, 'add_functions'));
-    // add_filter('timber/twig', array($this, 'add_extensions'));
+    add_filter('timber/twig', array($this, 'add_extensions'));
     add_filter('timber/twig/environment/options', array($this, 'set_environment_options'), 10, 1);
   }
 
@@ -57,12 +57,12 @@ class Twig
    *
    * @return object $twig
    */
-  // public function add_extensions(object $twig): object
-  // {
-  //   $twig->addExtension(new HtmlExtension());
+  public function add_extensions(object $twig): object
+  {
+    $twig->addExtension(new HtmlExtension());
 
-  //   return $twig;
-  // }
+    return $twig;
+  }
 
 
   /**

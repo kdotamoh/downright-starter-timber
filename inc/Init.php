@@ -22,6 +22,7 @@ class Init
   {
     return array(
       Setup\Twig::class,
+      Plugins\ACF\Fields\FrontPageFields::class
     );
   }
 

@@ -1,8 +1,68 @@
 {% extends "layouts/base.twig" %}
 
+{% set bio = post.meta('bio') %}
+{% set merch = post.meta('merchandise') %}
+{% set press = post.meta('press') %}
+{% set contact = post.meta('contact') %}
+
 {% block content %}
-	<div class="mt-4">
-		home page
-		<button data-component="button">I've been clicked 0 times</button>
+	<div class="">
+		<div id="bio" class="bg-[#FFD1C7] py-10 px-5 md:py-12 md:px-10 lg:py-0 lg:px-14 grid grid-cols-6 md:grid-cols-8 lg:grid-cols-12 gap-x-5 gap-y-8 md:pt-12 lg:pt-20">
+			<div class="col-span-6 md:col-span-4 lg:col-span-6">
+				<div class="bg-amber-200 w-full aspect-square">
+					{{- include('partial/image.twig', { image: bio.image, classes: ["relative w-full aspect-square overflow-hidden"], size: size }) -}}
+				</div>
+			</div>
+			<div class="col-span-6 md:col-span-4 lg:col-span-6">
+				<div class="max-w-[37.5rem] m-auto gap-y-2 lg:gap-y-4 flex flex-col ">
+					<div class="heading text-start mb-0">{{bio.heading}}</div>
+					<div class="lg:text-xl">{{bio.content}}</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="merch" class="py-10 px-5 md:py-12 md:px-10 lg:py-16 lg:px-16 grid grid-cols-6 md:grid-cols-8 lg:grid-cols-12 gap-x-5 gap-y-12">
+			<div class="col-start-1 col-span-6 px-8 md:px-0 md:col-start-2 md:col-span-6 lg:col-start-4">
+				<div class="heading">{{merch.heading}}</div>
+				<div class="text-center m-auto w-full lg:text-xl">{{merch.text}}</div>
+			</div>
+
+			{% for merch in merch.items %}
+				{% if merch.link is not empty %}
+					<div class="flex flex-col gap-y-2 col-span-3 md:col-span-4">
+						{{- include('partial/image.twig', { image: merch.image, classes: ["relative w-full aspect-square overflow-hidden"], size: size }) -}}
+						<div class="flex flex-col gap-y-6">
+							<div class="lg:text-xl">{{merch.content}}</div>
+							<div class="text-center ">
+								<a class="link" href="{{merch.link.url}}">{{merch.link.title}}</a>
+							</div>
+						</div>
+					</div>
+				{% endif %}
+			{% endfor %}
+
+			<div class="col-start-1 col-span-6 px-8 md:px-0 md:col-start-2 md:col-span-6 lg:col-start-4 text-center">
+				<a class="link" href="{{merch.storefront_link.url}}">{{merch.storefront_link.title}}</a>
+			</div>
+		</div>
+
+		{# <div id="press" class="py-10 px-5 md:py-12 md:px-10 lg:py-16 lg:px-16 grid grid-cols-6 md:grid-cols-8 lg:grid-cols-12 gap-x-5 gap-y-8">
+			<div class="col-start-1 col-span-6 px-8 md:px-0 md:col-start-2 md:col-span-6 lg:col-start-4">
+				<div class="heading">{{press.heading}}</div>
+				<div class="text-center m-auto max-w-[20rem] lg:text-xl">{{press.text}}</div>
+			</div>
+		</div> #}
+
+		<div id="contact" class=" bg-[#CDEFDE] py-10 px-5 md:py-12 md:px-10 lg:py-16 lg:px-16 grid grid-cols-6 md:grid-cols-8 lg:grid-cols-12 gap-x-5 gap-y-8">
+			<div class="col-start-1 col-span-6 px-8 md:px-0 md:col-start-2 md:col-span-6 lg:col-start-4">
+				<div class="heading">{{contact.heading}}</div>
+				<div class="text-center m-auto lg:text-xl">{{contact.text}}</div>
+			</div>
+			<div class="col-start-1 col-span-6 px-8 md:px-0 md:col-start-2 md:col-span-6 lg:col-start-4 text-center">
+				<a class="link" href="{{contact.contact_form_link.url}}">{{contact.contact_form_link.title}}</a>
+			</div>
+		</div>
+
+		{# <button class="text-amber-300" data-component="button">I've been clicked 0 times</button> #}
 	</div>
 {% endblock %}
